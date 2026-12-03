@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NamekartFetch crawler</title>
+</head>
+<body style="font-family:sans-serif;max-width:680px;margin:2rem auto;padding:0 1rem;line-height:1.5">
+  <h1>NamekartFetch</h1>
+  <p>NamekartFetch is an automated crawler operated by [Company name]. It visits
+  public company websites to check that a website belongs to a company named in
+  public SEC filings.</p>
+
+  <h2>How it behaves</h2>
+  <ul>
+    <li>It identifies itself as <code>NamekartFetch/1.0</code> and links to this page.</li>
+    <li>It always obeys your robots.txt and has no override.</li>
+    <li>It makes at most one request every 2 seconds to any one site.</li>
+    <li>It does not log in, solve CAPTCHAs, or bypass blocks. If a site refuses it, it stops.</li>
+    <li>It only reads public pages and does not collect personal data from them.</li>
+  </ul>
+
+  <h2>How to block it</h2>
+  <p>Add this to your robots.txt:</p>
+  <pre>User-agent: NamekartFetch
+Disallow: /</pre>
+
+  <h2>Contact</h2>
+  <p>Questions or complaints: <a href="mailto:[monitored-email]">[monitored-email]</a>.
+  We respond within [2] business days.</p>
+</body>
+</html>
